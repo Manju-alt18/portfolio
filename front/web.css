@@ -244,37 +244,34 @@ nav ul a:hover::after { transform: scaleX(1); transform-origin: left; }
 }
 
 /* Graph wrapper */
+
+.gh-box {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  overflow: hidden;
+}
+
 .gh-graph {
-  position: relative;
   width: 100%;
   overflow-x: auto;
-  overflow-y: hidden;
-  padding: 5px 0 14px;
-  scrollbar-width: thin;
-  scrollbar-color: #22c55e #1e293b;
+  margin-top: 18px;
 }
 
-/* Graph image */
-.gh-box img {
+.gh-graph img {
   display: block;
   width: 100%;
-  min-width: 680px;
-  max-width: 100%;
+  min-width: 650px;
   height: auto;
-  border-radius: 8px;
-  transition: transform 0.3s ease;
 }
 
-/* Description */
 .gh-note {
-  position: relative;
-  color: #94a3b8;
+  color: var(--muted);
   font-size: 0.9rem;
-  line-height: 1.7;
-  margin: 18px 0 0;
-  padding-top: 18px;
-  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  margin-top: 14px;
 }
+
 
 /* Mobile */
 @media (max-width: 768px) {
